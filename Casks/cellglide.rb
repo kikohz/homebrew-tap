@@ -1,6 +1,6 @@
 cask "cellglide" do
-  version "1.4.2"
-  sha256 "89bed109547c944b4614f3d87b6b1f996cbedbfa991e889d33321adb32289f64"
+  version "1.5.0"
+  sha256 "1db181ae437c751c02e99b19d59cfa62db73a2cf244229955e255654ca39ad6d"
 
   url "https://cellglide.com/downloads/CellGlide-#{version}-macOS-universal.zip"
   name "CellGlide"
